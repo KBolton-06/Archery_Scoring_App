@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Archer
+comment1.params=
+comment1.target=java.lang.String\ toString()
+comment1.text=\r\n\ used\ to\ return\ a\ concatenated\ string\ value\ for\ the\ user\ inputted\ data\ fields\r\n
+comment2.params=
+comment2.target=void\ addDetails()
+comment2.text=\r\nmethod\ is\ used\ to\ quickly\ concatenate\ the\ entered\ values\ \r\n
+numComments=3

@@ -1,0 +1,7 @@
+National,540,60,Yards,Compound,Outdoor
+York,1300,100,Yards,Recurve,Outdoor
+Portsmouth,556,20,Yards,Compound,Indoor
+Western,400,50,Yards,Recurve,Outdoor
+Vegas,260,18,Metres,Recurve,Indoor
+WA18,342,18,Metres,Barebow,Indoor
+Bray,260,20,Yards,Longbow,Indoor

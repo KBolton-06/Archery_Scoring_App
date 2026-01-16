@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Statistics
+comment1.params=tempStats
+comment1.target=void\ addStatsToArray(Statistics)
+comment1.text=\r\n\ statistics\ data\ is\ added\ to\ a\ temporary\ array\ to\ be\ later\ written\ to\ file\ and\ processed\r\n
+comment2.params=
+comment2.target=void\ readScoresFromFile()
+comment2.text=\r\n\ file\ reader\ runs\ until\ it\ finds\ a\ blank\ space\ in\ the\ file\ which\ indicates\ it\ to\ stop\r\n\ all\ data\ is\ split\ using\ the\ commas\ in\ the\ file\ and\ added\ to\ the\ table\ in\ the\ search\ sort\ panel\r\n\ the\ process\ is\ wrapped\ in\ a\ try-catch\ block\ due\ to\ the\ possibility\ of\ errors\r\n
+comment3.params=
+comment3.target=void\ writeScoresToFile()
+comment3.text=\r\n\ buffered\ writer\ has\ been\ used\ so\ the\ file\ can\ be\ ammended\ instead\ of\ overwritten\r\n\ each\ set\ of\ song\ details\ are\ written\ to\ a\ new\ line\r\n\ stack\ trace\ is\ displayed\ if\ an\ error\ occurs\r\n
+comment4.params=
+comment4.target=void\ sortClubRecordsByRound()
+comment4.text=\r\n\ insertion\ sort\ used\ to\ order\ statistics\ by\ round\ name\ aplhabetically\r\n
+comment5.params=
+comment5.target=void\ sortClubRecordsByScore()
+comment5.text=\r\n\ insertion\ sort\ is\ used\ to\ order\ the\ display\ table\ for\ statistics\ by\ score\ in\ descending\ order\r\n
+comment6.params=
+comment6.target=void\ sortClubRecordsByGolds()
+comment6.text=\r\n\ insertion\ sort\ is\ used\ to\ order\ the\ display\ table\ for\ statistics\ by\ the\ number\ of\ golds\ in\ descending\ order\r\n
+numComments=7

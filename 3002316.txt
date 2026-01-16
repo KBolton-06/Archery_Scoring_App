@@ -1,0 +1,4 @@
+York,1430,138,144
+National,250,12,70
+Portsmouth,120,5,54
+Warick,387,21,48

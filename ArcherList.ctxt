@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=ArcherList
+comment1.params=tempArcher
+comment1.target=void\ addToArray(Archer)
+comment1.text=\r\n\ adds\ data\ to\ thearcher\ array\ for\ processing\ and\ storage\r\n
+comment2.params=
+comment2.target=void\ archiveArcher()
+comment2.text=\r\n\ used\ in\ order\ to\ remove\ visibility\ of\ arcger\ profiles\ that\ are\ no\ longer\ active\r\n
+comment3.params=
+comment3.target=void\ writeArchersToFile()
+comment3.text=\r\n\ buffered\ writer\ has\ been\ used\ so\ the\ file\ can\ be\ ammended\ instead\ of\ overwritten\r\n\ each\ set\ of\ song\ details\ are\ written\ to\ a\ new\ line\r\n\ stack\ trace\ is\ displayed\ if\ an\ error\ occurs\r\n
+comment4.params=
+comment4.target=void\ readArchersFromFile()
+comment4.text=\r\n\ file\ reader\ runs\ until\ it\ finds\ a\ blank\ space\ in\ the\ file\ which\ indicates\ it\ to\ stop\r\n\ all\ data\ is\ split\ using\ the\ commas\ in\ the\ file\ and\ added\ to\ the\ table\ in\ the\ search\ sort\ panel\r\n\ the\ process\ is\ wrapped\ in\ a\ try-catch\ block\ due\ to\ the\ possibility\ of\ errors\r\n
+comment5.params=
+comment5.target=void\ searchByAgbNum()
+comment5.text=\r\n\ insertion\ sort\ is\ used\ to\ locate\ the\ archer\ profile\ to\ be\ archived\r\n
+comment6.params=
+comment6.target=void\ sortByForename()
+comment6.text=\r\n\ insertion\ sort\ used\ to\ order\ alphabetically\ by\ forname\r\n
+comment7.params=
+comment7.target=void\ sortBySurname()
+comment7.text=\r\n\ insertion\ sort\ used\ to\ order\ alphabetically\ by\ surname\r\n
+comment8.params=
+comment8.target=void\ sortByAgbNum()
+comment8.text=\r\n\ bubble\ sort\ is\ used\ to\ sort\ the\ archer\ profiles\ by\ descending\ archery\ gb\ number\r\n
+numComments=9

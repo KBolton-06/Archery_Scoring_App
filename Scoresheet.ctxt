@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Scoresheet
+comment1.params=arrowValue
+comment1.target=void\ scoreArrow(int)
+comment1.text=\r\n\ this\ method\ is\ used\ whenever\ an\ arrow\ value\ button\ is\ clicked\ to\ add\ the\ value\ to\ the\ system\r\n\ the\ system\ orders\ the\ list\ of\ values\ correctly\ and\ increments\ the\ end,\ dozen\ and\ running\ totals\ \r\n\ as\ well\ as\ the\ number\ of\ golds\ and\ average\ arrow\ value\r\n
+comment2.params=
+comment2.target=void\ scoreEnd()
+comment2.text=\r\n\ this\ resets\ the\ previous\ ends\ first\ arrow\ value\ and\ total\ so\ the\ re-ordering\ of\ entered\ arrow\ values\ can\ be\ completed\ \r\n
+comment3.params=
+comment3.target=void\ scoreDozen()
+comment3.text=\r\n\ this\ method\ is\ called\ at\ the\ start\ of\ a\ dozen\ to\ reset\ the\ golds\ and\ hits\ values\ for\ the\ current\ dozen\r\n
+numComments=4

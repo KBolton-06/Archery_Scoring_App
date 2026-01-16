@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Record
+comment1.params=tempRecord
+comment1.target=void\ addToArray(Record)
+comment1.text=\r\n\ used\ to\ store\ the\ newest\ inputted\ data\ to\ the\ records\ array\ for\ processing\r\n
+comment2.params=
+comment2.target=void\ sortClubRecordsByRound()
+comment2.text=\r\n\ The\ method\ uses\ an\ insertion\ sort\ to\ re-order\ the\ record\ data\ aplhabetically\ by\ round\ name\ \r\n
+comment3.params=
+comment3.target=void\ sortClubRecordsByScore()
+comment3.text=\r\n\ The\ method\ uses\ an\ insertion\ sort\ to\ re-order\ the\ record\ data\ by\ score\ in\ descending\ order\r\n
+comment4.params=
+comment4.target=void\ sortClubRecordsBySeason()
+comment4.text=\r\n\ Insertion\ sort\ is\ used\ to\ sort\ the\ data\ by\ the\ season\ -\ grouping\ outdoor\ &\ indoor\ rounds\ together\ respectively\r\n
+comment5.params=
+comment5.target=void\ readRecordsFromFile()
+comment5.text=\r\n\ file\ reader\ runs\ until\ it\ finds\ a\ blank\ space\ in\ the\ file\ which\ indicates\ it\ to\ stop\r\n\ all\ data\ is\ split\ using\ the\ commas\ in\ the\ file\ and\ added\ to\ the\ table\ in\ the\ search\ sort\ panel\r\n\ the\ process\ is\ wrapped\ in\ a\ try-catch\ block\ due\ to\ the\ possibility\ of\ errors\r\n
+comment6.params=
+comment6.target=void\ writeRecordsToFile()
+comment6.text=\r\n\ buffered\ writer\ has\ been\ used\ so\ the\ file\ can\ be\ ammended\ instead\ of\ overwritten\r\n\ each\ set\ of\ song\ details\ are\ written\ to\ a\ new\ line\r\n\ stack\ trace\ is\ displayed\ if\ an\ error\ occurs\r\n
+numComments=7

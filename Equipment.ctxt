@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Equipment
+comment1.params=tempEqSet
+comment1.target=void\ addToArray(Equipment)
+comment1.text=\r\n\ used\ to\ store\ the\ newest\ inputted\ data\ to\ an\ equipment\ array\ for\ processing\r\n
+numComments=2
