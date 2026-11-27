@@ -1,12 +1,9 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all they need to know. The comments should usually include at least:
-------------------------------------------------------------------------
+Archery Scoring System V1.
 
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+This system is coded in Java using BlueJ as the IDE.
+The system is designed as a tool to be used to log and track an archers scores throughout training sessions.
+Each sub-system of the project is split into separate classes which each having its own file.
+The overall system is designed to run according to the principles of OOP with function calls being the way that areas of the program are called.
+
+
+There are some inefficiencies within the system that I hope to rectify in the next iteration of the system.
